@@ -6,6 +6,7 @@ public class Child extends Parent{
 		
 		//changes done by mamatha
 		System.out.print("hi");
+		System.out.println("heloooo");
 		
 	}
 }
